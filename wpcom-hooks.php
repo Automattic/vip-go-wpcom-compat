@@ -28,7 +28,7 @@ function wpcom_make_content_clickable( $content ) {
 	$split   = array();
 
 	// filter the array and combine <a></a>, <pre></pre>, <script></script> and <style></style> into one.
-	// none of these tags can be nested so when we see the opening tag, we grab everything untill we rea+ch the closing tag.
+	// none of these tags can be nested so when we see the opening tag, we grab everything until we reach the closing tag.
 	foreach ( $_split as $chunk ) {
 		if ( '' === $chunk ) {
 			continue;
