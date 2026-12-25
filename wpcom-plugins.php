@@ -6,8 +6,8 @@
  */
 
 /**
- * Loads a plugin on VIP Go, with compatability for the way things were done on WPcom.
- * Compatability for both WPcom's deprecated plugin versioning and the deprecated folder locations (theme & plugin).
+ * Loads a plugin on VIP Go, with compatibility for the way things were done on WPcom.
+ * Compatibility for both WPcom's deprecated plugin versioning and the deprecated folder locations (theme & plugin).
  *
  * @param string $plugin Optional. Folder name of the plugin, or the folder and plugin file name (such as wp-api/plugin.php), relative to WP_PLUGIN_DIR.
  * @param string $folder Subdirectory of WP_PLUGIN_DIR to load plugin from.

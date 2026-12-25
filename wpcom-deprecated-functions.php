@@ -15,7 +15,7 @@ function wpcom_vip_load_wp_rest_api() {
 }
 
 /**
- * By default HTTP is forced to be the cannonical version of URLs on WordPress.com.
+ * By default HTTP is forced to be the canonical version of URLs on WordPress.com.
  *
  * @deprecated Not applicable on VIP Go
  */

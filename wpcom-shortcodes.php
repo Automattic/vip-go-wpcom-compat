@@ -15,7 +15,7 @@ function wpcom_compat_protected_embed_table() {
 }
 
 /**
- * Provides simple backwards compatability with WordPress.com Protected Embeds.
+ * Provides simple backwards compatibility with WordPress.com Protected Embeds.
  * This does NOT provide the "protection" of the protected embeds, just renders them.
  *
  * If a site wants to use a different protected embeds plugin, they can by calling
